@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 40px 16px;
+}
+
+/* ---------- Menú principal ---------- */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.boton-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+    color: #ffffff;
+    font-family: "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.morado { background-color: #a812b0; }
+.verde  { background-color: #94c91e; }
+
+.morado:hover { background-color: #8a0e91; }
+.verde:hover  { background-color: #7aa616; }
+
+/* ---------- Tarjeta de formularios ---------- */
+.tarjeta {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 24px 30px 28px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h1 {
+    margin: 10px 0 18px;
+    font-size: 34px;
+    color: #2b2b2b;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    color: #555555;
+    font-size: 17px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 24px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0062cc;
+}
+
+/* ---------- Resultados ---------- */
+.resultados {
+    text-align: left;
+    margin-top: 14px;
+    font-size: 16px;
+    color: #111111;
+}
+
+.resultados p {
+    margin: 12px 0;
+}
+
+.resultados .error {
+    color: #b00020;
+    font-weight: bold;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 14px;
+    color: #007bff;
+    font-size: 14px;
+}
